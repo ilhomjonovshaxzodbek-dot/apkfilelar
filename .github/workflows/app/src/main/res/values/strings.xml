@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">Blurt</string>
-    <string name="exit_prompt">Chiqish uchun yana bir marta bosing</string>
-    <string name="no_browser_error">Havolani ochish uchun ilova topilmadi</string>
-</resources>
